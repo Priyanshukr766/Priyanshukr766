@@ -28,25 +28,5 @@ Building backend systems and exploring RAG, AI Agents and secure AI applications
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img width="49%" alt="GitHub stats" src="https://YOUR-DEPLOYMENT.vercel.app/api?username=priyanshukr766&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img width="49%" alt="Top languages" src="https://YOUR-DEPLOYMENT.vercel.app/api/top-langs/?username=priyanshukr766&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
----
-
-## Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=priyanshukr766&theme=tokyonight&hide_border=true)
-
----
-
-## Contribution Snake
-
-![Contribution Snake](https://raw.githubusercontent.com/priyanshukr766/priyanshukr766/output/github-contribution-grid-snake-dark.svg)
-
----
 
 <p align="center">Always learning. Always building.</p>
