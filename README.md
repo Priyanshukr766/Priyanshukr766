@@ -1,101 +1,69 @@
 
-<h1 align="center">Hi 👋, I'm Priyanshu Kumar</h1>
-<h3 align="center">Backend Developer | Exploring AI Engineering & RAG Systems</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=priyanshukr766&label=Profile%20Views&color=blueviolet&style=flat-square" />
-</p>
+\<h1 align="center">Priyanshu Kumar\</h1>
+\<h3 align="center">Backend Developer | Exploring AI Engineering\</h3>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=priyanshukr766&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
-</p>
+\<p align="center">
+&#x20; Building backend systems and exploring RAG, AI Agents and secure AI applications.
+\</p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🔭 Currently working on [RBAC-RAG](https://github.com/Priyanshukr766/RBAC-RAG)
-- 🌱 Learning about **RAG Security, AI Agents and AI Engineering**
-- 💻 Interested in **Backend Development, Distributed Systems and AI**
-- 💬 Ask me about **Backend Development, APIs, Databases and RAG**
-- 📫 Reach me at **priyanshukumarnk111@gmail.com**
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/priyanshu-kumar-072a8127a/">
-<img src="https://skillicons.dev/icons?i=linkedin" width="40" />
-</a>
-<a href="https://codeforces.com/profile/priyanshukr_123">
-<img src="https://skillicons.dev/icons?i=codeforces" width="40" />
-</a>
-<a href="https://leetcode.com/u/priyanshu_kr123/">
-<img src="https://skillicons.dev/icons?i=leetcode" width="40" />
-</a>
-</p>
+- Currently working on [RBAC-RAG](https://github.com/Priyanshukr766/RBAC-RAG)
+- Learning RAG Security, AI Agents and AI Engineering.
+- Interested in Backend Development, Distributed Systems and Artificial Intelligence.
+- Ask me about Backend Development, APIs, Databases and RAG.
+- Email: [priyanshukumarnk111@gmail.com](mailto\:priyanshukumarnk111@gmail.com)
 
 ---
 
-## 🛠️ Languages and Tools
+## Connect With Me
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,nodejs,express,react,nextjs,docker,postgres,mongodb,mysql,redis,git,github,linux,postman,firebase,nginx" />
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=priyanshukr766&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshukr766&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/priyanshu-kumar-072a8127a/](https://www.linkedin.com/in/priyanshu-kumar-072a8127a/)">LinkedIn\</a> •
+&#x20; \<a href="[https://codeforces.com/profile/priyanshukr_123](https://codeforces.com/profile/priyanshukr_123)">Codeforces\</a> •
+&#x20; \<a href="[https://leetcode.com/u/priyanshu_kr123/](https://leetcode.com/u/priyanshu_kr123/)">LeetCode\</a> •
+&#x20; \<a href="[https://www.geeksforgeeks.org/user/priyanshukn1vz/](https://www.geeksforgeeks.org/user/priyanshukn1vz/)">GeeksforGeeks\</a>
+\</p>
 
 ---
 
-## 🔥 Contribution Streak
+## Tech Stack
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshukr766&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshukr766&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,javascript,typescript,nodejs,express,react,nextjs,docker,postgres,mongodb,mysql,redis,git,github,linux,postman,firebase,nginx](https://skillicons.dev/icons?i=cpp,python,javascript,typescript,nodejs,express,react,nextjs,docker,postgres,mongodb,mysql,redis,git,github,linux,postman,firebase,nginx)" />
+\</p>
 
 ---
 
-## 📅 Contribution Calendar
+## GitHub Statistics
 
-<p align="center">
-<img src="https://ghchart.rshah.org/7aa2f7/priyanshukr766" width="100%" />
-</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=priyanshukr766&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=priyanshukr766\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshukr766&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshukr766\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" /> \</p>
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution Streak
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/priyanshukr766/priyanshukr766/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=priyanshukr766&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=priyanshukr766\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
 ---
 
-## 🚀 Featured Projects
+## Contribution Activity
 
-<p align="center">
-<a href="https://github.com/Priyanshukr766/RBAC-RAG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=priyanshukr766&repo=RBAC-RAG&theme=tokyonight&hide_border=true" />
-</a>
-</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=priyanshukr766&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=priyanshukr766\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Activity Graph" /> \</p>
 
 ---
 
-<h3 align="center">⭐ Thanks for visiting my profile!</h3>
-<p align="center">Always learning, building and improving.</p>
+## Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/priyanshukr766/priyanshukr766/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/priyanshukr766/priyanshukr766/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; Always learning. Always building.
+\</p>
