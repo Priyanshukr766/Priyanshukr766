@@ -18,7 +18,20 @@ Building backend systems and exploring RAG, AI Agents and secure AI applications
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/priyanshu-kumar-072a8127a/) • [Codeforces](https://codeforces.com/profile/priyanshukr_123) • [LeetCode](https://leetcode.com/u/priyanshu_kr123/) • [GeeksforGeeks](https://www.geeksforgeeks.org/user/priyanshukn1vz/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/priyanshu-kumar-072a8127a/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/priyanshukr_123" target="_blank">
+    <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="32" height="32" alt="Codeforces" />
+  </a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/priyanshu_kr123/" target="_blank">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32" height="32" alt="LeetCode" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/" target="_blank">
+    <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="32" height="32" alt="GeeksforGeeks" />
+  </a>
+</p>
 
 ---
 
