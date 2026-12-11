@@ -2,10 +2,10 @@
 <!--                       HERO BANNER                         -->
 <!-- ========================================================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E1B4B,100:0369A1&height=220&section=header&text=Priyanshu%20Kumar&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Secure%20RAG&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Priyanshu Kumar — Backend Developer & AI Systems" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E1B4B,100:0369A1&height=220&section=header&text=Priyanshu%20Kumar&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Python%20%E2%80%A2%20AI%20Engineering&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Priyanshu Kumar — Backend Developer, JavaScript, Python, AI Engineering" />
 
   <a href="https://github.com/Priyanshukr766">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Backend+Systems+%26+Distributed+APIs;Database-Enforced+Security+for+RAG+%26+AI+Agents;FastAPI+%E2%80%A2+PostgreSQL+RLS+%E2%80%A2+Redis+%E2%80%A2+LangGraph;Open+to+Backend+%26+AI+Engineering+Roles" alt="Typing animation: Backend Systems, Secure RAG, FastAPI, PostgreSQL RLS, Redis, LangGraph" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=740&lines=Backend+Developer+%7C+JavaScript+%26+Python;Building+APIs%2C+Databases+%26+Secure+RAG+Systems;Node.js+%E2%80%A2+Express+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis;Exploring+AI+Agents+%26+Distributed+Systems" alt="Typing animation: Backend Developer, JavaScript, Python, APIs, Databases, Secure RAG Systems" />
   </a>
 
   <br />
@@ -26,39 +26,37 @@
     <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/" target="_blank">
       <img src="https://img.shields.io/badge/GeeksforGeeks-0F172A?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46" alt="GeeksforGeeks" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=Priyanshukr766&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
 ---
 
 <!-- ========================================================= -->
-<!--                    ENGINEERING PROFILE                    -->
+<!--                         ABOUT ME                          -->
 <!-- ========================================================= -->
-<h2 align="center">⚡ Engineering Profile</h2>
+<h2 align="center">About Me</h2>
 
 <div align="center">
   <table width="100%">
     <tr>
-      <td width="50%" valign="top">
-        <h3>🧭 Focus &amp; Direction</h3>
+      <td width="52%" valign="top">
+        <h3>Overview</h3>
         <p>
-          I build <strong>backend systems</strong>, low-latency APIs, and <strong>security-first AI applications</strong> — focusing on where data engineering meets LLM architecture.
+          I build backend systems and full-stack applications in JavaScript, TypeScript, and Python, working mainly across APIs, databases, and applied AI.
         </p>
         <ul>
-          <li><strong>Flagship Work:</strong> <a href="https://github.com/Priyanshukr766/RBAC-RAG"><strong>RBAC-RAG</strong></a> — enforcing role-based access control at the PostgreSQL layer rather than via fragile prompt rules.</li>
-          <li><strong>Exploring:</strong> RAG Security, Multi-Agent Systems (<code>LangGraph</code>), and Distributed Systems.</li>
-          <li><strong>Ask Me About:</strong> Backend APIs, PostgreSQL RLS &amp; Indexing, Redis Caching, and Hybrid Retrieval.</li>
+          <li><strong>Currently working on:</strong> <a href="https://github.com/Priyanshukr766/RBAC-RAG"><strong>RBAC-RAG</strong></a> — enforcing document access control inside PostgreSQL instead of relying on LLM prompt instructions.</li>
+          <li><strong>Learning:</strong> RAG security, AI agents (<code>LangGraph</code>), and distributed systems.</li>
+          <li><strong>Ask me about:</strong> Backend development, APIs, PostgreSQL, Redis, and RAG.</li>
         </ul>
       </td>
-      <td width="50%" valign="top">
-        <h3>💻 Quick Snapshot</h3>
+      <td width="48%" valign="top">
+        <h3>Quick Info</h3>
         <ul>
-          <li>🔭 <strong>Currently Building:</strong> <a href="https://github.com/Priyanshukr766/RBAC-RAG">RBAC-RAG</a> (RLS + Hybrid Vector/BM25)</li>
-          <li>🧩 <strong>Core Domains:</strong> Backend Architecture · Secure AI · Search &amp; Caching</li>
-          <li>🏆 <strong>Problem Solving:</strong> Active across <a href="https://leetcode.com/u/priyanshu_kr123/">LeetCode</a>, <a href="https://codeforces.com/profile/priyanshukr_123">Codeforces</a> &amp; <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/">GFG</a></li>
-          <li>🤝 <strong>Open To:</strong> Backend, AI Engineering &amp; Full-Stack SWE roles</li>
-          <li>📬 <strong>Direct Contact:</strong> <a href="mailto:priyanshukumarnk111@gmail.com">priyanshukumarnk111@gmail.com</a></li>
+          <li><strong>Interests:</strong> Backend Development, Distributed Systems, AI Engineering</li>
+          <li><strong>Problem Solving:</strong> Active on <a href="https://leetcode.com/u/priyanshu_kr123/">LeetCode</a>, <a href="https://codeforces.com/profile/priyanshukr_123">Codeforces</a>, and <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/">GeeksforGeeks</a></li>
+          <li><strong>Open to:</strong> Backend, AI Engineering, and Full-Stack SWE roles</li>
+          <li><strong>Email:</strong> <a href="mailto:priyanshukumarnk111@gmail.com">priyanshukumarnk111@gmail.com</a></li>
         </ul>
       </td>
     </tr>
@@ -70,13 +68,13 @@
 <!-- ========================================================= -->
 <!--                     FEATURED PROJECTS                     -->
 <!-- ========================================================= -->
-<h2 align="center">🚀 Featured Engineering Work</h2>
+<h2 align="center">Featured Projects</h2>
 
 <div align="center">
   <table width="100%">
     <tr>
       <td width="50%" valign="top">
-        <h3>🔐 <a href="https://github.com/Priyanshukr766/RBAC-RAG">RBAC-RAG</a></h3>
+        <h3><a href="https://github.com/Priyanshukr766/RBAC-RAG">RBAC-RAG</a></h3>
         <p><em>Database-Enforced Access Control for Retrieval-Augmented Generation</em></p>
         <p>
           Enforces document permissions directly inside PostgreSQL via per-transaction <strong>Row-Level Security</strong> (<code>app.current_user_role</code>), rather than relying on LLM system prompts. Combines <code>pgvector</code> + BM25 hybrid retrieval, RRF fusion, cross-encoder reranking, role-scoped Redis caching, and dynamic PDF redaction — achieving <strong>0 leaks across 895 cross-role &amp; red-team security checks</strong>.
@@ -84,7 +82,7 @@
         <p><code>FastAPI</code> · <code>PostgreSQL RLS</code> · <code>pgvector</code> · <code>Redis</code> · <code>React</code> · <code>TypeScript</code></p>
       </td>
       <td width="50%" valign="top">
-        <h3>🛡️ <a href="https://github.com/Priyanshukr766/LeepSQL-AI-main">LeepSQL-AI</a></h3>
+        <h3><a href="https://github.com/Priyanshukr766/LeepSQL-AI-main">LeepSQL-AI</a></h3>
         <p><em>Natural Language to SQL with Enterprise-Grade Guardrails</em></p>
         <p>
           Microservices NL2SQL platform enabling plain-English database querying behind a <strong>5-layer security pipeline</strong> combining AI validation, backend query checks, read-only execution defaults, and human-in-the-loop SQL review before execution.
@@ -94,7 +92,7 @@
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>🧠 <a href="https://github.com/Priyanshukr766/1.cortexAI">CortexAI</a></h3>
+        <h3><a href="https://github.com/Priyanshukr766/1.cortexAI">CortexAI</a></h3>
         <p><em>Full-Stack Multi-Agent AI Workspace</em></p>
         <p>
           Microservice architecture pairing a React client and Express gateway (<code>auth</code>, <code>chat</code>, <code>agent</code>, <code>billing</code>) with <strong>LangGraph</strong> routing across specialist agents for web search, code, documents, slides, and image generation with PDF/vision understanding and Redis rate limiting.
@@ -102,7 +100,7 @@
         <p><code>Node.js</code> · <code>Express</code> · <code>LangGraph</code> · <code>React</code> · <code>MongoDB</code> · <code>Redis</code></p>
       </td>
       <td width="50%" valign="top">
-        <h3>⚡ <a href="https://github.com/Priyanshukr766/CodeUp">CodeUp</a></h3>
+        <h3><a href="https://github.com/Priyanshukr766/CodeUp">CodeUp</a></h3>
         <p><em>LeetCode-Style Workspace &amp; AI Coach for Codeforces</em></p>
         <p>
           Unified competitive programming IDE featuring Playwright problem scraping with 48h Upstash Redis caching, concurrent multi-language sample test execution, Monaco Editor, and personalized Gemini study roadmaps.
@@ -112,7 +110,7 @@
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>🎬 <a href="https://github.com/Priyanshukr766/YT-Notes">YT-Notes</a></h3>
+        <h3><a href="https://github.com/Priyanshukr766/YT-Notes">YT-Notes</a></h3>
         <p><em>Video Knowledge Extraction &amp; Local RAG Chat</em></p>
         <p>
           Extracts YouTube transcripts via captions or Whisper, runs checkpointed background ingestion with real-time SSE progress, builds structured study notes via map-reduce summarization, and powers locally-grounded RAG Q&amp;A.
@@ -120,7 +118,7 @@
         <p><code>FastAPI</code> · <code>React</code> · <code>Ollama</code> · <code>Whisper</code> · <code>Vector RAG</code></p>
       </td>
       <td width="50%" valign="top">
-        <h3>⚙️ <a href="https://github.com/Priyanshukr766/BackendWork">CodeVector</a></h3>
+        <h3><a href="https://github.com/Priyanshukr766/BackendWork">CodeVector</a></h3>
         <p><em>High-Scale ~200K Product Catalog Engine</em></p>
         <p>
           Full-stack catalog explorer engineered with composite-indexed <strong>cursor (keyset) pagination</strong> in PostgreSQL to guarantee constant-time navigation at arbitrary depth without <code>OFFSET</code> query degradation.
@@ -136,7 +134,7 @@
 <!-- ========================================================= -->
 <!--                        TECH STACK                         -->
 <!-- ========================================================= -->
-<h2 align="center">🛠️ Tech Stack &amp; Tooling</h2>
+<h2 align="center">Tech Stack &amp; Tooling</h2>
 
 <div align="center">
   <table width="100%">
@@ -191,7 +189,7 @@
 <!-- ========================================================= -->
 <!--                PROBLEM SOLVING & ANALYTICS                -->
 <!-- ========================================================= -->
-<h2 align="center">📊 Problem Solving &amp; GitHub Metrics</h2>
+<h2 align="center">Problem Solving &amp; GitHub Metrics</h2>
 
 <div align="center">
   <table width="100%">
@@ -221,7 +219,7 @@
 <!-- ========================================================= -->
 <div align="center">
   <p>
-    <sub>Open to <strong>Backend</strong>, <strong>AI Systems</strong>, and <strong>Full-Stack Software Engineering</strong> opportunities — let's build something impactful together.</sub>
+    <sub>Open to Backend, AI Engineering, and Full-Stack roles — feel free to reach out via <a href="mailto:priyanshukumarnk111@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/priyanshu-kumar-072a8127a/" target="_blank">LinkedIn</a>.</sub>
   </p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E1B4B,100:0369A1&height=110&section=footer&text=Always%20learning.%20Always%20building.&fontSize=18&fontColor=BAE6FD&fontAlignY=68" width="100%" alt="Always learning. Always building." />
 </div>
