@@ -8,7 +8,9 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=740&lines=Backend+Developer+%7C+JavaScript+%26+Python;Building+APIs%2C+Databases+%26+Secure+RAG+Systems;Node.js+%E2%80%A2+Express+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis;Exploring+AI+Agents+%26+Distributed+Systems" alt="Typing animation: Backend Developer, JavaScript, Python, APIs, Databases, Secure RAG Systems" />
   </a>
 
-  <br />
+  <p>
+    Backend &amp; full-stack developer working in <strong>JavaScript</strong>, <strong>TypeScript</strong>, and <strong>Python</strong> — building reliable APIs, database-driven systems, and security-first AI applications.
+  </p>
 
   <p>
     <a href="https://www.linkedin.com/in/priyanshu-kumar-072a8127a/" target="_blank">
@@ -29,7 +31,7 @@
   </p>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=3" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!--                         ABOUT ME                          -->
@@ -39,31 +41,26 @@
 <div align="center">
   <table width="100%">
     <tr>
-      <td width="52%" valign="top">
+      <td width="48%" valign="top">
         <h3>Overview</h3>
-        <p>
-          I build backend systems and full-stack applications in JavaScript, TypeScript, and Python, working mainly across APIs, databases, and applied AI.
-        </p>
         <ul>
           <li><strong>Currently working on:</strong> <a href="https://github.com/Priyanshukr766/RBAC-RAG"><strong>RBAC-RAG</strong></a> — enforcing document access control inside PostgreSQL instead of relying on LLM prompt instructions.</li>
           <li><strong>Learning:</strong> RAG security, AI agents (<code>LangGraph</code>), and distributed systems.</li>
+          <li><strong>Interests:</strong> Backend Development, Distributed Systems, AI Engineering.</li>
           <li><strong>Ask me about:</strong> Backend development, APIs, PostgreSQL, Redis, and RAG.</li>
-        </ul>
-      </td>
-      <td width="48%" valign="top">
-        <h3>Quick Info</h3>
-        <ul>
-          <li><strong>Interests:</strong> Backend Development, Distributed Systems, AI Engineering</li>
-          <li><strong>Problem Solving:</strong> Active on <a href="https://leetcode.com/u/priyanshu_kr123/">LeetCode</a>, <a href="https://codeforces.com/profile/priyanshukr_123">Codeforces</a>, and <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/">GeeksforGeeks</a></li>
-          <li><strong>Open to:</strong> Backend, AI Engineering, and Full-Stack SWE roles</li>
+          <li><strong>Open to:</strong> Backend, AI Engineering, and Full-Stack SWE roles.</li>
           <li><strong>Email:</strong> <a href="mailto:priyanshukumarnk111@gmail.com">priyanshukumarnk111@gmail.com</a></li>
         </ul>
+      </td>
+      <td width="52%" align="center" valign="middle">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=1800&pause=500&color=38BDF8&background=0D1117&center=false&vCenter=false&multiline=true&width=520&height=118&lines=%C2%A0%C2%A0%24+whoami++++%3A%3A+priyanshu_kumar;%C2%A0%C2%A0%24+building++%3A%3A+RBAC-RAG+%28Postgres+RLS+%2B+Hybrid+RAG%29;%C2%A0%C2%A0%24+stack+++++%3A%3A+JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Node+%C2%B7+FastAPI+%C2%B7+Redis;%C2%A0%C2%A0%24+exploring+%3A%3A+RAG+Security+%C2%B7+LangGraph+%C2%B7+Dist.+Systems;%C2%A0%C2%A0%24+status++++%3A%3A+Open+to+Backend+%26+AI+Engineering+roles" width="100%" alt="Animated terminal summary of Priyanshu Kumar" />
       </td>
     </tr>
   </table>
 </div>
 
----
+<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=3" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!--                     FEATURED PROJECTS                     -->
@@ -129,7 +126,24 @@
   </table>
 </div>
 
----
+<details>
+<summary><strong>Interactive Architecture Spotlight: How RBAC-RAG Enforces Zero-Leak Retrieval (Click to Expand)</strong></summary>
+
+```mermaid
+flowchart LR
+    A["Client (Verified JWT)"] --> B["FastAPI Gateway"]
+    B --> C["PostgreSQL Tx (SET LOCAL app.current_user_role)"]
+    C --> D["Row-Level Security Policy Filter"]
+    D --> E["pgvector + BM25 Hybrid Search"]
+    E --> F["RRF Fusion + Cross-Encoder Rerank"]
+    F --> G["Role-Scoped Redis Cache & Redacted Citations"]
+    G --> H["Immutable Audit Log"]
+```
+
+</details>
+
+<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=3" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!--                        TECH STACK                         -->
@@ -184,7 +198,8 @@
   </p>
 </div>
 
----
+<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=3" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!--                PROBLEM SOLVING & ANALYTICS                -->
@@ -210,9 +225,16 @@
       </td>
     </tr>
   </table>
+
+  <br />
+
+  <a href="https://github.com/Priyanshukr766" target="_blank">
+    <img src="https://streak-stats.demolab.com?user=Priyanshukr766&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=818cf8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=8b949e" alt="GitHub Contribution Streak" />
+  </a>
 </div>
 
----
+<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:38BDF8,100:0D1117&height=3" width="100%" alt="" />
 
 <!-- ========================================================= -->
 <!--                        FOOTER WAVE                        -->
