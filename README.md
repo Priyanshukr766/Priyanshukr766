@@ -1,45 +1,227 @@
-# Priyanshu Kumar
+<!-- ========================================================= -->
+<!--                       HERO BANNER                         -->
+<!-- ========================================================= -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E1B4B,100:0369A1&height=220&section=header&text=Priyanshu%20Kumar&fontSize=50&fontColor=F8FAFC&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Secure%20RAG&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Priyanshu Kumar — Backend Developer & AI Systems" />
 
-### Backend Developer | Exploring AI Engineering
-
-Building backend systems and exploring RAG, AI Agents and secure AI applications.
-
----
-
-## About Me
-
-- Currently working on [RBAC-RAG](https://github.com/Priyanshukr766/RBAC-RAG)
-- Learning RAG Security, AI Agents and AI Engineering.
-- Interested in Backend Development, Distributed Systems and Artificial Intelligence.
-- Ask me about Backend Development, APIs, Databases and RAG.
-- Email: priyanshukumarnk111@gmail.com
-
----
-
-## Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/priyanshu-kumar-072a8127a/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="32" height="32" alt="LinkedIn" />
-  </a>&nbsp;&nbsp;
-  <a href="https://codeforces.com/profile/priyanshukr_123" target="_blank">
-    <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="32" height="32" alt="Codeforces" />
-  </a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/priyanshu_kr123/" target="_blank">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32" height="32" alt="LeetCode" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/" target="_blank">
-    <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="32" height="32" alt="GeeksforGeeks" />
+  <a href="https://github.com/Priyanshukr766">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Backend+Systems+%26+Distributed+APIs;Database-Enforced+Security+for+RAG+%26+AI+Agents;FastAPI+%E2%80%A2+PostgreSQL+RLS+%E2%80%A2+Redis+%E2%80%A2+LangGraph;Open+to+Backend+%26+AI+Engineering+Roles" alt="Typing animation: Backend Systems, Secure RAG, FastAPI, PostgreSQL RLS, Redis, LangGraph" />
   </a>
-</p>
+
+  <br />
+
+  <p>
+    <a href="https://www.linkedin.com/in/priyanshu-kumar-072a8127a/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
+    </a>
+    <a href="mailto:priyanshukumarnk111@gmail.com">
+      <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    </a>
+    <a href="https://leetcode.com/u/priyanshu_kr123/" target="_blank">
+      <img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+    </a>
+    <a href="https://codeforces.com/profile/priyanshukr_123" target="_blank">
+      <img src="https://img.shields.io/badge/Codeforces-0F172A?style=for-the-badge&logo=codeforces&logoColor=38BDF8" alt="Codeforces" />
+    </a>
+    <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/" target="_blank">
+      <img src="https://img.shields.io/badge/GeeksforGeeks-0F172A?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46" alt="GeeksforGeeks" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=Priyanshukr766&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
+  </p>
+</div>
 
 ---
 
-## Tech Stack
+<!-- ========================================================= -->
+<!--                    ENGINEERING PROFILE                    -->
+<!-- ========================================================= -->
+<h2 align="center">⚡ Engineering Profile</h2>
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,python,javascript,typescript,nodejs,express,react,nextjs,docker,postgres,mongodb,mysql,redis,git,github,linux,postman,firebase,nginx)](https://skillicons.dev)
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🧭 Focus &amp; Direction</h3>
+        <p>
+          I build <strong>backend systems</strong>, low-latency APIs, and <strong>security-first AI applications</strong> — focusing on where data engineering meets LLM architecture.
+        </p>
+        <ul>
+          <li><strong>Flagship Work:</strong> <a href="https://github.com/Priyanshukr766/RBAC-RAG"><strong>RBAC-RAG</strong></a> — enforcing role-based access control at the PostgreSQL layer rather than via fragile prompt rules.</li>
+          <li><strong>Exploring:</strong> RAG Security, Multi-Agent Systems (<code>LangGraph</code>), and Distributed Systems.</li>
+          <li><strong>Ask Me About:</strong> Backend APIs, PostgreSQL RLS &amp; Indexing, Redis Caching, and Hybrid Retrieval.</li>
+        </ul>
+      </td>
+      <td width="50%" valign="top">
+        <h3>💻 Quick Snapshot</h3>
+        <ul>
+          <li>🔭 <strong>Currently Building:</strong> <a href="https://github.com/Priyanshukr766/RBAC-RAG">RBAC-RAG</a> (RLS + Hybrid Vector/BM25)</li>
+          <li>🧩 <strong>Core Domains:</strong> Backend Architecture · Secure AI · Search &amp; Caching</li>
+          <li>🏆 <strong>Problem Solving:</strong> Active across <a href="https://leetcode.com/u/priyanshu_kr123/">LeetCode</a>, <a href="https://codeforces.com/profile/priyanshukr_123">Codeforces</a> &amp; <a href="https://www.geeksforgeeks.org/user/priyanshukn1vz/">GFG</a></li>
+          <li>🤝 <strong>Open To:</strong> Backend, AI Engineering &amp; Full-Stack SWE roles</li>
+          <li>📬 <strong>Direct Contact:</strong> <a href="mailto:priyanshukumarnk111@gmail.com">priyanshukumarnk111@gmail.com</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
+<!-- ========================================================= -->
+<!--                     FEATURED PROJECTS                     -->
+<!-- ========================================================= -->
+<h2 align="center">🚀 Featured Engineering Work</h2>
 
-<p align="center">Always learning. Always building.</p>
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🔐 <a href="https://github.com/Priyanshukr766/RBAC-RAG">RBAC-RAG</a></h3>
+        <p><em>Database-Enforced Access Control for Retrieval-Augmented Generation</em></p>
+        <p>
+          Enforces document permissions directly inside PostgreSQL via per-transaction <strong>Row-Level Security</strong> (<code>app.current_user_role</code>), rather than relying on LLM system prompts. Combines <code>pgvector</code> + BM25 hybrid retrieval, RRF fusion, cross-encoder reranking, role-scoped Redis caching, and dynamic PDF redaction — achieving <strong>0 leaks across 895 cross-role &amp; red-team security checks</strong>.
+        </p>
+        <p><code>FastAPI</code> · <code>PostgreSQL RLS</code> · <code>pgvector</code> · <code>Redis</code> · <code>React</code> · <code>TypeScript</code></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>🛡️ <a href="https://github.com/Priyanshukr766/LeepSQL-AI-main">LeepSQL-AI</a></h3>
+        <p><em>Natural Language to SQL with Enterprise-Grade Guardrails</em></p>
+        <p>
+          Microservices NL2SQL platform enabling plain-English database querying behind a <strong>5-layer security pipeline</strong> combining AI validation, backend query checks, read-only execution defaults, and human-in-the-loop SQL review before execution.
+        </p>
+        <p><code>FastAPI</code> · <code>LangGraph</code> · <code>Ollama</code> · <code>React</code> · <code>TypeScript</code></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🧠 <a href="https://github.com/Priyanshukr766/1.cortexAI">CortexAI</a></h3>
+        <p><em>Full-Stack Multi-Agent AI Workspace</em></p>
+        <p>
+          Microservice architecture pairing a React client and Express gateway (<code>auth</code>, <code>chat</code>, <code>agent</code>, <code>billing</code>) with <strong>LangGraph</strong> routing across specialist agents for web search, code, documents, slides, and image generation with PDF/vision understanding and Redis rate limiting.
+        </p>
+        <p><code>Node.js</code> · <code>Express</code> · <code>LangGraph</code> · <code>React</code> · <code>MongoDB</code> · <code>Redis</code></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>⚡ <a href="https://github.com/Priyanshukr766/CodeUp">CodeUp</a></h3>
+        <p><em>LeetCode-Style Workspace &amp; AI Coach for Codeforces</em></p>
+        <p>
+          Unified competitive programming IDE featuring Playwright problem scraping with 48h Upstash Redis caching, concurrent multi-language sample test execution, Monaco Editor, and personalized Gemini study roadmaps.
+        </p>
+        <p><code>Node.js</code> · <code>Express</code> · <code>React</code> · <code>Python</code> · <code>Supabase</code> · <code>Redis</code></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🎬 <a href="https://github.com/Priyanshukr766/YT-Notes">YT-Notes</a></h3>
+        <p><em>Video Knowledge Extraction &amp; Local RAG Chat</em></p>
+        <p>
+          Extracts YouTube transcripts via captions or Whisper, runs checkpointed background ingestion with real-time SSE progress, builds structured study notes via map-reduce summarization, and powers locally-grounded RAG Q&amp;A.
+        </p>
+        <p><code>FastAPI</code> · <code>React</code> · <code>Ollama</code> · <code>Whisper</code> · <code>Vector RAG</code></p>
+      </td>
+      <td width="50%" valign="top">
+        <h3>⚙️ <a href="https://github.com/Priyanshukr766/BackendWork">CodeVector</a></h3>
+        <p><em>High-Scale ~200K Product Catalog Engine</em></p>
+        <p>
+          Full-stack catalog explorer engineered with composite-indexed <strong>cursor (keyset) pagination</strong> in PostgreSQL to guarantee constant-time navigation at arbitrary depth without <code>OFFSET</code> query degradation.
+        </p>
+        <p><code>Node.js</code> · <code>Express</code> · <code>PostgreSQL</code> · <code>React</code> · <code>Vite</code></p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+<!-- ========================================================= -->
+<!--                        TECH STACK                         -->
+<!-- ========================================================= -->
+<h2 align="center">🛠️ Tech Stack &amp; Tooling</h2>
+
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" align="center" valign="middle">
+        <h4>Languages</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript&theme=dark" alt="C++, Python, JavaScript, TypeScript" />
+        </a>
+        <br /><sub><code>C++</code> · <code>Python</code> · <code>JavaScript</code> · <code>TypeScript</code></sub>
+      </td>
+      <td width="50%" align="center" valign="middle">
+        <h4>Backend &amp; Frameworks</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,react,nextjs&theme=dark" alt="FastAPI, Node.js, Express, React, Next.js" />
+        </a>
+        <br /><sub><code>FastAPI</code> · <code>Node.js</code> · <code>Express</code> · <code>React</code> · <code>Next.js</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center" valign="middle">
+        <h4>Databases &amp; Caching</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Redis, Firebase" />
+        </a>
+        <br /><sub><code>PostgreSQL</code> · <code>MongoDB</code> · <code>MySQL</code> · <code>Redis</code> · <code>Firebase</code></sub>
+      </td>
+      <td width="50%" align="center" valign="middle">
+        <h4>Infra, DevOps &amp; Tools</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,postman&theme=dark" alt="Docker, Nginx, Linux, Git, GitHub, Postman" />
+        </a>
+        <br /><sub><code>Docker</code> · <code>Nginx</code> · <code>Linux</code> · <code>Git</code> · <code>GitHub</code> · <code>Postman</code></sub>
+      </td>
+    </tr>
+  </table>
+
+  <br />
+
+  <p>
+    <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=38BDF8" alt="LangGraph" />
+    <img src="https://img.shields.io/badge/pgvector-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="pgvector" />
+    <img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Ollama" />
+    <img src="https://img.shields.io/badge/Gemini_AI-0F172A?style=for-the-badge&logo=googlegemini&logoColor=818CF8" alt="Gemini AI" />
+    <img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+    <img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  </p>
+</div>
+
+---
+
+<!-- ========================================================= -->
+<!--                PROBLEM SOLVING & ANALYTICS                -->
+<!-- ========================================================= -->
+<h2 align="center">📊 Problem Solving &amp; GitHub Metrics</h2>
+
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="52%" align="center" valign="middle">
+        <a href="https://leetcode.com/u/priyanshu_kr123/" target="_blank">
+          <img src="https://leetcard.jacoblin.cool/priyanshu_kr123?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="100%" alt="Priyanshu Kumar LeetCode Stats & 52-Week Heatmap" />
+        </a>
+      </td>
+      <td width="48%" align="center" valign="middle">
+        <a href="https://github.com/Priyanshukr766" target="_blank">
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Priyanshukr766&layout=compact&langs_count=6&card_width=450&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b" width="100%" alt="Most Used Languages" />
+        </a>
+        <br />
+        <a href="https://github.com/Priyanshukr766" target="_blank">
+          <img src="https://github-stats-extended.vercel.app/api?username=Priyanshukr766&show_icons=true&hide_rank=true&hide=stars,issues,prs&include_all_commits=true&card_width=450&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&border_color=1e293b" width="100%" alt="GitHub Activity Stats" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+<!-- ========================================================= -->
+<!--                        FOOTER WAVE                        -->
+<!-- ========================================================= -->
+<div align="center">
+  <p>
+    <sub>Open to <strong>Backend</strong>, <strong>AI Systems</strong>, and <strong>Full-Stack Software Engineering</strong> opportunities — let's build something impactful together.</sub>
+  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E1B4B,100:0369A1&height=110&section=footer&text=Always%20learning.%20Always%20building.&fontSize=18&fontColor=BAE6FD&fontAlignY=68" width="100%" alt="Always learning. Always building." />
+</div>
